@@ -1,0 +1,17 @@
+# Kevin Chun
+
+> Co-founder of Taji, the AI-pilled trading OS. Based in San Francisco.
+
+Kevin created [Taji](https://github.com/TajiAI/Taji) with his friend [Nicolena Stiles](https://nicolena.net/). Before that, he spent a decade on data and backend infrastructure at scale, most recently at Netflix. He has been trading and investing since his first paycheck at 21.
+
+## Projects
+
+- [Taji](https://github.com/TajiAI/Taji): The AI-pilled trading OS.
+- [robinhood-for-agents](https://github.com/kevin1chun/robinhood-for-agents): AI-native tooling for Robinhood integration.
+- [schmear](https://github.com/kevin1chun/schmear): Intelligent load balancing across AI subscriptions.
+
+## Contact
+
+- [GitHub](https://github.com/kevin1chun)
+- [LinkedIn](https://www.linkedin.com/in/kevin1chun/)
+- [X](https://x.com/kevin1chun)
